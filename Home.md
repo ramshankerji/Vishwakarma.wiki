@@ -9,6 +9,8 @@ Ideas for Consideration ( in Random Order ):
 * Handle live monitor addition, disconnection etc. Which windows message to handle? WM_Monitor or WM_Device?
 * Handle usb Network card live addition, disconnection etc.
 * Enable precompiled headers for standard library, directx libraries and external dependency libraries.
+* Internalize unordered_map in RAM manager or use alternatives other than std library.
+* Integrated fast::float library. Used by chromium etc.
 
 High Level milestones:
 
